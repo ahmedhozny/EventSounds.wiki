@@ -5,4 +5,4 @@ A default file `config.yml` will be created (if it hasn't already) instantly whe
 All plugins are disabled by default `SimpleAuth: False`, You should enable them by changing the value to true `EconomyAPI: true`. This enables EventSounds to check for plugins with true value **only**.
 Afterwards, a file will be created for plugin with true in a dictionary `externalplugins`. Open the file with the plugin name you want and make your own edits!
 
-### Information about plugins:
+### Information about plugins: [here](https://github.com/killer549/EventSounds/wiki/Poggit-plugins-(external-plugins))
