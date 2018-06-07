@@ -7,5 +7,5 @@ EventSounds is a Pocketmine-MP plugin that plays a sound when a specified event 
 
 - [Poggit plugins (external plugins)](https://github.com/killer549/EventSounds/wiki/Poggit-plugins-(external-plugins))
 
-- [Sounds list](https://github.com/killer549/EventSounds/wiki/Sounds)
+- [Sounds](https://github.com/killer549/EventSounds/wiki/Sounds)
 
