@@ -1,0 +1,8 @@
+# Welcome to the _EventSounds_ plugin wiki! <img src="https://github.com/killer549/EventSounds/blob/master/icon.png" align="top" width="52"> 
+
+EventSounds is a Pocketmine-MP plugin that plays a sound when a specified event is called whether from the core or from other **implemented plugins**. Sounds played depend on the settings from configuration files.
+
+## Quick Navigation
+
+
+
